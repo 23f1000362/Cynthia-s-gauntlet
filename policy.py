@@ -34,7 +34,7 @@ _OPPM = {
     "gastrodon": [("ground", "physical", 100, 100, 0), ("water", "special", 95, 100, 0)],
     "lucario": [("fighting", "special", 90, 100, 0), ("steel", "special", 80, 100, 0), ("normal", "physical", 80, 100, 2)],
     "milotic": [("water", "special", 120, 80, 0), ("ice", "special", 95, 100, 0)],
-    "garchomp": [("ground", "physical", 100, 100, 0), ("dragon", "physical", 80, 100, 0), ("rock", "physical", 100, 80, 0)],
+    "garchomp": [("ground", "physical", 100, 100, 0), ("dragon", "physical", 80, 100, 0), ("rock", "physical", 100, 80, 0), ("fighting", "physical", 75, 100, 0)],
     "giratina-altered": [("ghost", "physical", 120, 100, 0), ("fighting", "special", 90, 100, 0),
                          ("ground", "special", 90, 100, 0), ("dragon", "physical", 80, 100, 0)],
 }
@@ -122,7 +122,7 @@ def _my_dmg(mon, m, opp_types, opp_stats, opp_stg, own_burn):
     hits = 1.0
     if (m.get("max_hits") or 1) > 1:
         hits = 3.0 if (m.get("max_hits") or 1) >= 5 else 2.0
-    return b * e * 0.925 * hits
+    return b * e * 0.925 * hits * 0.85
 
 
 def _opp_dmg_on(mon, opp_stats, opp_types, opp_moves, opp_stg, mon_stg):
@@ -142,7 +142,7 @@ def _opp_dmg_on(mon, opp_stats, opp_types, opp_moves, opp_stg, mon_stg):
         b = (22.0 * p * a_stat * _SM.get(a_stage, 1.0) / max(1.0, d_stat * _SM.get(d_stage, 1.0))) / 50.0 + 2.0
         if t in opp_types:
             b *= 1.5
-        d = b * e * 0.925 * (acc / 100.0)
+        d = b * e * 0.925 * (acc / 100.0) * 1.14
         if d > best:
             best = d
         if pr > 0 and d > best_prio_dmg:
@@ -281,6 +281,7 @@ def choose_move(state: dict) -> dict:
                 best_a = a
 
         if can_ko and (faster or True):
+            # still take a guaranteed KO unless about to be KO'd first by non-faster foe (then KO is moot)
             pass
 
         # switching decision
