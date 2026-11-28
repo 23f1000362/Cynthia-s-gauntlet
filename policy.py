@@ -1,11 +1,3 @@
-"""Matchup-aware policy for Cynthia's Gauntlet (pure Python, no imports).
-
-Based on the organizers' example best_policy.py (type chart / stat tables / damage formula),
-extended with species-agnostic duel simulation: every move and every switch is scored by
-simulating the head-to-head race (speed, priority, PP, accuracy) against the opponent's
-known moves, so it works with any team.
-"""
-
 _TC = {
     "normal": (set(), {"rock", "steel"}, {"ghost"}),
     "fire": ({"grass", "ice", "bug", "steel"}, {"fire", "water", "rock", "dragon"}, set()),
@@ -289,7 +281,6 @@ def choose_move(state: dict) -> dict:
                 best_a = a
 
         if can_ko and (faster or True):
-            # still take a guaranteed KO unless we're about to be KO'd first by non-faster foe (then KO is moot)
             pass
 
         # switching decision
