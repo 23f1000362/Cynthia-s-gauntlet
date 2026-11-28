@@ -2,57 +2,57 @@
   "team_name": "Matchup Mashers",
   "pokemon": [
     {
+      "species": "hoothoot",
+      "moves": [
+        "air-slash",
+        "heat-wave",
+        "wing-attack",
+        "shadow-ball"
+      ]
+    },
+    {
+      "species": "primeape",
+      "moves": [
+        "earthquake",
+        "seed-bomb",
+        "ice-punch",
+        "cross-chop"
+      ]
+    },
+    {
+      "species": "electivire",
+      "moves": [
+        "earthquake",
+        "ice-punch",
+        "thunder-punch",
+        "thunderbolt"
+      ]
+    },
+    {
       "species": "ambipom",
       "moves": [
         "ice-punch",
         "seed-bomb",
         "fire-punch",
-        "water-pulse"
+        "shadow-ball"
       ]
     },
     {
-      "species": "kadabra",
-      "moves": [
-        "psychic",
-        "energy-ball",
-        "shadow-ball",
-        "psybeam"
-      ]
-    },
-    {
-      "species": "sneasel",
-      "moves": [
-        "ice-punch",
-        "brick-break",
-        "ice-shard",
-        "shadow-claw"
-      ]
-    },
-    {
-      "species": "staraptor",
-      "moves": [
-        "brave-bird",
-        "tackle",
-        "ominous-wind",
-        "wing-attack"
-      ]
-    },
-    {
-      "species": "gliscor",
-      "moves": [
-        "earthquake",
-        "ice-fang",
-        "aerial-ace",
-        "feint-attack"
-      ]
-    },
-    {
-      "species": "hoppip",
+      "species": "lombre",
       "moves": [
         "seed-bomb",
-        "aerial-ace",
-        "energy-ball",
-        "tackle"
+        "ice-beam",
+        "hydro-pump",
+        "fire-punch"
+      ]
+    },
+    {
+      "species": "murkrow",
+      "moves": [
+        "brave-bird",
+        "dark-pulse",
+        "heat-wave",
+        "shadow-ball"
       ]
     }
   ]
