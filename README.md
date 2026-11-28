@@ -14,7 +14,3 @@ It uses no imports, no files and no hidden information.
 ## How to run
 python -m sim.validate team.json
 python -m engine.policy --check policy.py
-
-## Credits
-Team and policy developed with help from Claude (Anthropic); built on the organizers' example policy.
-Who did what: <add your names>
