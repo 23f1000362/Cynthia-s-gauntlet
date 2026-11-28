@@ -1,0 +1,59 @@
+{
+  "team_name": "Matchup Mashers",
+  "pokemon": [
+    {
+      "species": "ambipom",
+      "moves": [
+        "ice-punch",
+        "seed-bomb",
+        "fire-punch",
+        "water-pulse"
+      ]
+    },
+    {
+      "species": "kadabra",
+      "moves": [
+        "psychic",
+        "energy-ball",
+        "shadow-ball",
+        "psybeam"
+      ]
+    },
+    {
+      "species": "sneasel",
+      "moves": [
+        "ice-punch",
+        "brick-break",
+        "ice-shard",
+        "shadow-claw"
+      ]
+    },
+    {
+      "species": "staraptor",
+      "moves": [
+        "brave-bird",
+        "tackle",
+        "ominous-wind",
+        "wing-attack"
+      ]
+    },
+    {
+      "species": "gliscor",
+      "moves": [
+        "earthquake",
+        "ice-fang",
+        "aerial-ace",
+        "feint-attack"
+      ]
+    },
+    {
+      "species": "hoppip",
+      "moves": [
+        "seed-bomb",
+        "aerial-ace",
+        "energy-ball",
+        "tackle"
+      ]
+    }
+  ]
+}
